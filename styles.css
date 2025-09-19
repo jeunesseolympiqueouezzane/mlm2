@@ -1,0 +1,281 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Top right buttons */
+.top-buttons {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+    display: flex;
+    gap: 15px;
+}
+
+.clickable-logo {
+    height: 40px;
+    width: auto;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.3));
+}
+
+.clickable-logo:hover {
+    transform: scale(1.1);
+    filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.4));
+}
+
+/* Bottom right sint image */
+.bottom-right-image {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.sint-logo {
+    height: 120px;
+    width: auto;
+    opacity: 0.7;
+    transition: all 0.3s ease;
+}
+
+.sint-logo:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+/* Floating animation */
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Additional sint images */
+.sint-top-left {
+    position: fixed;
+    top: 100px;
+    left: 30px;
+    z-index: 500;
+}
+
+.sint-middle-left {
+    position: fixed;
+    top: 50%;
+    left: 20px;
+    transform: translateY(-50%);
+    z-index: 500;
+}
+
+.sint-middle-right {
+    position: fixed;
+    top: 40%;
+    right: 30px;
+    transform: translateY(-50%);
+    z-index: 500;
+}
+
+.sint-top-center {
+    position: fixed;
+    top: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 500;
+}
+
+.sint-bottom-left {
+    position: fixed;
+    bottom: 120px;
+    left: 40px;
+    z-index: 500;
+}
+
+.sint-center-left {
+    position: fixed;
+    top: 30%;
+    left: 50px;
+    transform: translateY(-50%);
+    z-index: 500;
+}
+
+.sint-center-right {
+    position: fixed;
+    top: 60%;
+    right: 50px;
+    transform: translateY(-50%);
+    z-index: 500;
+}
+
+.sint-small {
+    height: 80px;
+    width: auto;
+    opacity: 0.5;
+    transition: all 0.3s ease;
+}
+
+.sint-medium {
+    height: 100px;
+    width: auto;
+    opacity: 0.6;
+    transition: all 0.3s ease;
+}
+
+.sint-tiny {
+    height: 60px;
+    width: auto;
+    opacity: 0.4;
+    transition: all 0.3s ease;
+}
+
+.sint-small:hover, .sint-medium:hover, .sint-tiny:hover {
+    opacity: 0.8;
+    transform: scale(1.15);
+}
+
+/* Recruit images positioning */
+.recruit-top-right {
+    position: fixed;
+    top: 140px;
+    right: 15%;
+    z-index: 300;
+}
+
+.recruit-middle-center {
+    position: fixed;
+    top: 45%;
+    left: 25%;
+    transform: translateY(-50%);
+    z-index: 300;
+}
+
+.recruit-bottom-right {
+    position: fixed;
+    bottom: 140px;
+    right: 25%;
+    z-index: 300;
+}
+
+.recruit-center-top {
+    position: fixed;
+    top: 25%;
+    left: 65%;
+    transform: translateY(-50%);
+    z-index: 300;
+}
+
+.recruit-left-bottom {
+    position: fixed;
+    bottom: 180px;
+    left: 25%;
+    z-index: 300;
+}
+
+.recruit-right-middle {
+    position: fixed;
+    top: 65%;
+    right: 15%;
+    transform: translateY(-50%);
+    z-index: 300;
+}
+
+.recruit-small {
+    height: 70px;
+    width: auto;
+    opacity: 0.25;
+    transition: all 0.3s ease;
+}
+
+.recruit-tiny {
+    height: 50px;
+    width: auto;
+    opacity: 0.2;
+    transition: all 0.3s ease;
+}
+
+.recruit-small:hover, .recruit-tiny:hover {
+    opacity: 0.5;
+    transform: scale(1.1);
+}
+
+/* Pulse animation for variety */
+@keyframes pulse {
+    0%, 100% {
+        opacity: 0.5;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.7;
+        transform: scale(1.05);
+    }
+}
+
+/* Simple image container */
+.image-container {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+}
+
+.main-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Bottom members count */
+.members-count {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+.members-text {
+    color: #FFD700;
+    font-size: 12px;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .top-buttons {
+        top: 15px;
+        right: 15px;
+        gap: 8px;
+    }
+    
+    .btn-primary, .btn-secondary {
+        padding: 6px 12px;
+        font-size: 10px;
+    }
+    
+    .members-count {
+        bottom: 15px;
+        left: 15px;
+        padding: 5px 10px;
+    }
+    
+    .members-text {
+        font-size: 10px;
+    }
+}
